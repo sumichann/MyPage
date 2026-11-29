@@ -1,101 +1,110 @@
 {
-  "generatedAt": "2026-11-22T06:56:45.376328Z",
+  "generatedAt": "2026-11-29T07:34:35.754966Z",
   "model": "gpt-5.4-mini",
   "concepts": [
     {
       "label": "Sumiaki Kusahata",
-      "summary": "東京大学で研究する本人名義の人物。",
+      "summary": "東京大学関係の研究者・学生として活動する本人。",
       "weight": 10,
       "category": "identity",
       "mix": {
-        "research": 0,
+        "research": 1,
         "create": 0,
         "play": 0,
         "explore": 0,
         "reflect": 0
       },
       "related": [
-        "草将 澄秋",
-        "東京大学"
+        "東京大学",
+        "関野研究室",
+        "価値交換工学",
+        "Mercari R4D"
       ],
       "evidence": [
         "github.com/sumichann",
-        "youtube.com/@sumihosdrums",
-        "note.com/chenchuchu",
         "https://archive.ismrm.org/2025/1112.html",
-        "https://r4d.mercari.com/en/news/250922_vxe_lcm2025_media/",
-        "https://researchmap.jp/motofumi-fushimi"
-      ]
-    },
-    {
-      "label": "東京大学 工学系研究科",
-      "summary": "東京大学の大学院で学び、研究している。",
-      "weight": 8,
-      "category": "background",
-      "mix": {
-        "research": 2,
-        "create": 0,
-        "play": 0,
-        "explore": 0,
-        "reflect": 0
-      },
-      "related": [
-        "Sumiaki Kusahata",
-        "河原研究室",
-        "価値交換工学"
-      ],
-      "evidence": [
-        "https://t.u-tokyo.ac.jp/en/press/pr2025-09-12-001",
-        "https://r4d.mercari.com/en/news/250922_vxe_lcm2025_media/",
+        "https://www.bee.t.u-tokyo.ac.jp/member_e2024.html",
         "https://www.riise.u-tokyo.ac.jp/en/research_programs/vxe/members",
-        "https://www.bee.t.u-tokyo.ac.jp/member_e2024.html"
+        "https://www.t.u-tokyo.ac.jp/en/press/pr2025-09-12-001"
       ]
     },
     {
-      "label": "河原研究室",
-      "summary": "東京大学の河原研究室で研究している。",
-      "weight": 7,
+      "label": "東京大学・関野研究室",
+      "summary": "東京大学の関野研究室に所属し、特任助教として活動。",
+      "weight": 9,
       "category": "background",
       "mix": {
-        "research": 2,
+        "research": 3,
         "create": 1,
         "play": 0,
         "explore": 0,
         "reflect": 0
       },
       "related": [
-        "東京大学 工学系研究科",
-        "AIと循環型経済"
+        "MRI",
+        "MEG",
+        "生体磁気",
+        "磁気共鳴"
       ],
       "evidence": [
-        "https://t.u-tokyo.ac.jp/en/press/pr2025-09-12-001",
-        "https://r4d.mercari.com/en/news/250922_vxe_lcm2025_media/"
+        "https://www.bee.t.u-tokyo.ac.jp/member_e2024.html",
+        "https://archive.ismrm.org/2025/1112.html",
+        "https://researchmap.jp/motofumi-fushimi"
       ]
     },
     {
       "label": "価値交換工学",
-      "summary": "東大RIISEの価値交換工学に関わる共同研究者として掲載されている。",
-      "weight": 6,
+      "summary": "東大RIISEの価値交換工学に関わる研究協働の一員。",
+      "weight": 8,
       "category": "background",
       "mix": {
         "research": 2,
-        "create": 0,
+        "create": 1,
         "play": 0,
         "explore": 0,
         "reflect": 1
       },
       "related": [
-        "東京大学 工学系研究科",
-        "AIと循環型経済"
+        "Mercari R4D",
+        "サーキュラーエコノミー",
+        "衣類の環境負荷",
+        "AI"
       ],
       "evidence": [
         "https://www.riise.u-tokyo.ac.jp/en/research_programs/vxe/members",
-        "https://www.riise.u-tokyo.ac.jp/news/vxe"
+        "https://www.riise.u-tokyo.ac.jp/news",
+        "https://www.riise.u-tokyo.ac.jp/news/vxe",
+        "https://r4d.mercari.com/en/news/250922_vxe_lcm2025_media/",
+        "https://www.t.u-tokyo.ac.jp/en/press/pr2025-09-12-001"
       ]
     },
     {
-      "label": "AIと循環型経済",
-      "summary": "中古衣類の環境負荷を可視化する研究に取り組んでいる。",
+      "label": "Mercari R4Dとの共同研究",
+      "summary": "メルカリR4Dとの共同研究で衣類の環境影響推定を進めた。",
+      "weight": 8,
+      "category": "background",
+      "mix": {
+        "research": 3,
+        "create": 2,
+        "play": 0,
+        "explore": 0,
+        "reflect": 1
+      },
+      "related": [
+        "LCA",
+        "サーキュラーエコノミー",
+        "Vision-Language Model",
+        "古着"
+      ],
+      "evidence": [
+        "https://r4d.mercari.com/en/news/250922_vxe_lcm2025_media/",
+        "https://r4d.mercari.com/en/publications/",
+        "https://www.t.u-tokyo.ac.jp/en/press/pr2025-09-12-001"
+      ]
+    },
+    {
+      "label": "衣類の環境負荷推定",
+      "summary": "フリマアプリ上の古着情報から環境影響を自動推定する研究に関与。",
       "weight": 9,
       "category": "research",
       "mix": {
@@ -106,63 +115,20 @@
         "reflect": 1
       },
       "related": [
-        "OpenAI GPT-4o",
-        "衣類のCFP自動算出",
-        "Mercari R4D"
+        "LCA",
+        "GHG",
+        "循環型経済",
+        "GPT-4o"
       ],
       "evidence": [
-        "https://t.u-tokyo.ac.jp/en/press/pr2025-09-12-001",
+        "https://www.t.u-tokyo.ac.jp/en/press/pr2025-09-12-001",
         "https://r4d.mercari.com/en/news/250922_vxe_lcm2025_media/",
-        "https://r4d.mercari.com/en/publications/",
-        "https://www.riise.u-tokyo.ac.jp/news/vxe"
+        "https://r4d.mercari.com/en/publications/"
       ]
     },
     {
-      "label": "衣類のCFP自動算出",
-      "summary": "フリマアプリの衣類から環境負荷を自動推定する成果に関与した。",
-      "weight": 9,
-      "category": "project",
-      "mix": {
-        "research": 3,
-        "create": 3,
-        "play": 0,
-        "explore": 0,
-        "reflect": 1
-      },
-      "related": [
-        "AIと循環型経済",
-        "OpenAI GPT-4o"
-      ],
-      "evidence": [
-        "https://t.u-tokyo.ac.jp/en/press/pr2025-09-12-001",
-        "https://r4d.mercari.com/en/news/250922_vxe_lcm2025_media/",
-        "https://r4d.mercari.com/en/publications/",
-        "https://www.riise.u-tokyo.ac.jp/news/vxe"
-      ]
-    },
-    {
-      "label": "OpenAI GPT-4o",
-      "summary": "衣類情報抽出のためのVLMとして用いた。",
-      "weight": 5,
-      "category": "tool",
-      "mix": {
-        "research": 1,
-        "create": 1,
-        "play": 0,
-        "explore": 0,
-        "reflect": 0
-      },
-      "related": [
-        "衣類のCFP自動算出",
-        "AIと循環型経済"
-      ],
-      "evidence": [
-        "https://t.u-tokyo.ac.jp/en/press/pr2025-09-12-001"
-      ]
-    },
-    {
-      "label": "B1マッピング",
-      "summary": "複素B1の同時推定を扱うMRI研究に関わっている。",
+      "label": "Multi-echo Bloch-Siegert shift method",
+      "summary": "B1強度と位相を同時取得するMRI手法の研究に参加。",
       "weight": 8,
       "category": "research",
       "mix": {
@@ -174,28 +140,9 @@
       },
       "related": [
         "MRI",
-        "マルチエコーBloch–Siegert shift method"
-      ],
-      "evidence": [
-        "https://archive.ismrm.org/2025/1112.html",
-        "https://researchmap.jp/motofumi-fushimi"
-      ]
-    },
-    {
-      "label": "マルチエコーBloch–Siegert shift method",
-      "summary": "複素B1マッピングのための手法研究の共著者である。",
-      "weight": 8,
-      "category": "project",
-      "mix": {
-        "research": 3,
-        "create": 2,
-        "play": 0,
-        "explore": 0,
-        "reflect": 0
-      },
-      "related": [
-        "B1マッピング",
-        "MRI"
+        "B1 mapping",
+        "7T scanner",
+        "electrical property tomography"
       ],
       "evidence": [
         "https://archive.ismrm.org/2025/1112.html",
@@ -204,28 +151,30 @@
     },
     {
       "label": "MRI",
-      "summary": "MRIを用いた定量画像化や電磁気特性推定の研究歴がある。",
+      "summary": "MRIを用いた定量画像化や電磁気特性分布の研究経験がある。",
       "weight": 7,
       "category": "research",
       "mix": {
         "research": 3,
-        "create": 1,
+        "create": 2,
         "play": 0,
         "explore": 0,
         "reflect": 0
       },
       "related": [
-        "B1マッピング",
-        "電気特性画像化"
+        "定量画像化",
+        "電気特性",
+        "B1 mapping"
       ],
       "evidence": [
-        "https://researchmap.jp/motofumi-fushimi",
-        "https://archive.ismrm.org/2025/1112.html"
+        "github.com/sumichann",
+        "https://archive.ismrm.org/2025/1112.html",
+        "https://researchmap.jp/motofumi-fushimi"
       ]
     },
     {
       "label": "MEG",
-      "summary": "脳磁図計測・逆問題・磁気シールドに関する研究に関わっている。",
+      "summary": "脳磁図(MEG)の計測・逆問題・磁気シールドに関わる研究を継続。",
       "weight": 8,
       "category": "research",
       "mix": {
@@ -236,28 +185,30 @@
         "reflect": 0
       },
       "related": [
-        "脳磁図逆問題",
-        "ウェアラブル磁気シールド"
+        "磁気シールド",
+        "逆問題",
+        "磁場・電流源モデル"
       ],
       "evidence": [
         "https://researchmap.jp/motofumi-fushimi"
       ]
     },
     {
-      "label": "脳磁図逆問題",
-      "summary": "神経活動源の推定や多重極モデルに基づく解法を扱っている。",
-      "weight": 8,
+      "label": "脳磁図の逆問題",
+      "summary": "磁場と電流源の多重極モデルに基づく電流源推定に関与。",
+      "weight": 7,
       "category": "research",
       "mix": {
         "research": 3,
         "create": 2,
         "play": 0,
         "explore": 0,
-        "reflect": 0
+        "reflect": 1
       },
       "related": [
         "MEG",
-        "電流源推定システム"
+        "電流源推定",
+        "多重極モデル"
       ],
       "evidence": [
         "https://researchmap.jp/motofumi-fushimi"
@@ -265,7 +216,7 @@
     },
     {
       "label": "ウェアラブル磁気シールド",
-      "summary": "実験室外でのMEGを可能にする磁気シールド開発に関与している。",
+      "summary": "実験室外でのMEG計測を可能にする磁気シールド開発に関わる。",
       "weight": 7,
       "category": "project",
       "mix": {
@@ -277,7 +228,8 @@
       },
       "related": [
         "MEG",
-        "磁気キャンセルシステム"
+        "一般環境",
+        "磁気キャンセル"
       ],
       "evidence": [
         "https://researchmap.jp/motofumi-fushimi"
@@ -285,106 +237,29 @@
     },
     {
       "label": "電流源推定システム",
-      "summary": "電流源推定のシステム・方法・プログラムの特許に名を連ねている。",
+      "summary": "電流源推定のためのシステム・方法・プログラムの特許に関与。",
       "weight": 6,
       "category": "project",
       "mix": {
         "research": 2,
-        "create": 2,
+        "create": 3,
         "play": 0,
         "explore": 0,
         "reflect": 0
       },
       "related": [
-        "脳磁図逆問題"
+        "特許",
+        "MEG",
+        "逆問題"
       ],
       "evidence": [
         "https://researchmap.jp/motofumi-fushimi"
       ]
     },
     {
-      "label": "経頭蓋磁気刺激コイル",
-      "summary": "TMSコイルの特許に関与している。",
-      "weight": 5,
-      "category": "project",
-      "mix": {
-        "research": 1,
-        "create": 2,
-        "play": 0,
-        "explore": 0,
-        "reflect": 0
-      },
-      "related": [
-        "電気・磁気刺激",
-        "研究機器"
-      ],
-      "evidence": [
-        "https://researchmap.jp/motofumi-fushimi"
-      ]
-    },
-    {
-      "label": "MNE-Python",
-      "summary": "人間の神経生理データを扱うオープンソースPythonパッケージへの貢献がある。",
+      "label": "GitHub Pagesの個人サイト",
+      "summary": "GitHub Pagesで公開した個人サイトを運営。",
       "weight": 6,
-      "category": "tool",
-      "mix": {
-        "research": 2,
-        "create": 1,
-        "play": 0,
-        "explore": 0,
-        "reflect": 0
-      },
-      "related": [
-        "Python"
-      ],
-      "evidence": [
-        "https://researchmap.jp/motofumi-fushimi"
-      ]
-    },
-    {
-      "label": "Python",
-      "summary": "研究用ソフトやWebアプリの開発に使っている。",
-      "weight": 5,
-      "category": "tool",
-      "mix": {
-        "research": 1,
-        "create": 2,
-        "play": 0,
-        "explore": 0,
-        "reflect": 0
-      },
-      "related": [
-        "MNE-Python",
-        "MyPage",
-        "annotation-app"
-      ],
-      "evidence": [
-        "github.com/sumichann"
-      ]
-    },
-    {
-      "label": "Jupyter Notebook",
-      "summary": "修士実験コードの実装媒体として使っている。",
-      "weight": 4,
-      "category": "tool",
-      "mix": {
-        "research": 2,
-        "create": 1,
-        "play": 0,
-        "explore": 0,
-        "reflect": 0
-      },
-      "related": [
-        "master_experience"
-      ],
-      "evidence": [
-        "github.com/sumichann"
-      ]
-    },
-    {
-      "label": "MyPage",
-      "summary": "GitHub Pagesで公開した個人サイト。",
-      "weight": 5,
       "category": "project",
       "mix": {
         "research": 0,
@@ -394,8 +269,8 @@
         "reflect": 1
       },
       "related": [
-        "Python",
-        "GitHub Pages"
+        "GitHub",
+        "Python"
       ],
       "evidence": [
         "github.com/sumichann"
@@ -403,7 +278,7 @@
     },
     {
       "label": "annotation-app",
-      "summary": "自作のPythonアプリケーション。",
+      "summary": "Pythonで作成したアノテーション用アプリのリポジトリ。",
       "weight": 5,
       "category": "project",
       "mix": {
@@ -414,7 +289,28 @@
         "reflect": 0
       },
       "related": [
-        "Python"
+        "Python",
+        "GitHub"
+      ],
+      "evidence": [
+        "github.com/sumichann"
+      ]
+    },
+    {
+      "label": "master_experience",
+      "summary": "音声修士実験のコードをまとめたNotebook。",
+      "weight": 6,
+      "category": "project",
+      "mix": {
+        "research": 3,
+        "create": 2,
+        "play": 0,
+        "explore": 0,
+        "reflect": 0
+      },
+      "related": [
+        "音声",
+        "Jupyter Notebook"
       ],
       "evidence": [
         "github.com/sumichann"
@@ -422,7 +318,7 @@
     },
     {
       "label": "riise_webapp_checking",
-      "summary": "Webアプリ確認用のPythonリポジトリ。",
+      "summary": "PythonでのWebアプリ確認用リポジトリ。",
       "weight": 4,
       "category": "project",
       "mix": {
@@ -433,6 +329,48 @@
         "reflect": 0
       },
       "related": [
+        "Python",
+        "Web app"
+      ],
+      "evidence": [
+        "github.com/sumichann"
+      ]
+    },
+    {
+      "label": "Python",
+      "summary": "主な開発言語としてPythonを使っている。",
+      "weight": 6,
+      "category": "tool",
+      "mix": {
+        "research": 1,
+        "create": 3,
+        "play": 0,
+        "explore": 0,
+        "reflect": 0
+      },
+      "related": [
+        "Jupyter Notebook",
+        "GitHub Pages",
+        "アプリ開発"
+      ],
+      "evidence": [
+        "github.com/sumichann"
+      ]
+    },
+    {
+      "label": "Jupyter Notebook",
+      "summary": "実験コードの記録・実装にNotebookを使っている。",
+      "weight": 5,
+      "category": "tool",
+      "mix": {
+        "research": 2,
+        "create": 2,
+        "play": 0,
+        "explore": 0,
+        "reflect": 0
+      },
+      "related": [
+        "master_experience",
         "Python"
       ],
       "evidence": [
@@ -440,28 +378,71 @@
       ]
     },
     {
-      "label": "ギター",
-      "summary": "ギター購入1年記念の演奏動画を上げている。",
-      "weight": 8,
-      "category": "music",
+      "label": "Open-source Python packageの貢献",
+      "summary": "MNE-PythonへのContributorとして公開OSSに関わる。",
+      "weight": 5,
+      "category": "tech-skill",
+      "mix": {
+        "research": 2,
+        "create": 2,
+        "play": 0,
+        "explore": 0,
+        "reflect": 0
+      },
+      "related": [
+        "MNE-Python",
+        "MEG",
+        "EEG"
+      ],
+      "evidence": [
+        "https://researchmap.jp/motofumi-fushimi"
+      ]
+    },
+    {
+      "label": "MNE-Python",
+      "summary": "神経生理データ解析のオープンソースPythonパッケージに貢献。",
+      "weight": 5,
+      "category": "tool",
+      "mix": {
+        "research": 2,
+        "create": 2,
+        "play": 0,
+        "explore": 0,
+        "reflect": 0
+      },
+      "related": [
+        "Open-source",
+        "MEG",
+        "EEG"
+      ],
+      "evidence": [
+        "https://researchmap.jp/motofumi-fushimi"
+      ]
+    },
+    {
+      "label": "YouTubeの共同ドラムチャンネル",
+      "summary": "共同チャンネルで演奏動画や記録映像を公開。",
+      "weight": 7,
+      "category": "project",
       "mix": {
         "research": 0,
-        "create": 1,
+        "create": 2,
         "play": 3,
         "explore": 0,
         "reflect": 1
       },
       "related": [
-        "RADWIMPS",
-        "8films"
+        "drums",
+        "cover",
+        "ライブ"
       ],
       "evidence": [
         "youtube.com/@sumihosdrums"
       ]
     },
     {
-      "label": "ドラム",
-      "summary": "共同チャンネル名や演奏投稿から、ドラム演奏の活動がうかがえる。",
+      "label": "ドラム演奏",
+      "summary": "カバー演奏やライブ動画でドラムを演奏している。",
       "weight": 8,
       "category": "music",
       "mix": {
@@ -472,8 +453,51 @@
         "reflect": 0
       },
       "related": [
-        "YouTubeチャンネル",
-        "バンドカバー"
+        "YouTube",
+        "バンド",
+        "cover"
+      ],
+      "evidence": [
+        "youtube.com/@sumihosdrums"
+      ]
+    },
+    {
+      "label": "ギター演奏",
+      "summary": "ギター購入1年記念の演奏動画や五月祭でのバンド演奏がある。",
+      "weight": 8,
+      "category": "music",
+      "mix": {
+        "research": 0,
+        "create": 1,
+        "play": 3,
+        "explore": 0,
+        "reflect": 0
+      },
+      "related": [
+        "RADWIMPS",
+        "Uchu Conbini",
+        "五月祭"
+      ],
+      "evidence": [
+        "youtube.com/@sumihosdrums"
+      ]
+    },
+    {
+      "label": "バンドカバー",
+      "summary": "RADWIMPSやcetowなどのコピー・カバー演奏を継続。",
+      "weight": 7,
+      "category": "music",
+      "mix": {
+        "research": 0,
+        "create": 1,
+        "play": 3,
+        "explore": 0,
+        "reflect": 0
+      },
+      "related": [
+        "ライブ",
+        "cover",
+        "コピー"
       ],
       "evidence": [
         "youtube.com/@sumihosdrums"
@@ -481,8 +505,8 @@
     },
     {
       "label": "RADWIMPS",
-      "summary": "RADWIMPSのコピーやカバーを多数演奏している。",
-      "weight": 8,
+      "summary": "RADWIMPSの楽曲を五月祭や卒業ライブで演奏。",
+      "weight": 7,
       "category": "music",
       "mix": {
         "research": 0,
@@ -494,28 +518,7 @@
       "related": [
         "君と羊と青",
         "ハイパーベンチレイション",
-        "トレモロ",
-        "光"
-      ],
-      "evidence": [
-        "youtube.com/@sumihosdrums"
-      ]
-    },
-    {
-      "label": "バンドカバー",
-      "summary": "学祭やライブでのバンドカバー演奏を継続している。",
-      "weight": 7,
-      "category": "music",
-      "mix": {
-        "research": 0,
-        "create": 2,
-        "play": 3,
-        "explore": 0,
-        "reflect": 0
-      },
-      "related": [
-        "RADWIMPS",
-        "五月祭ステージ"
+        "トレモロ"
       ],
       "evidence": [
         "youtube.com/@sumihosdrums"
@@ -523,7 +526,7 @@
     },
     {
       "label": "五月祭ステージ",
-      "summary": "東京大学五月祭でバンド演奏を行っている。",
+      "summary": "東京大学五月祭のステージでバンド演奏を行った。",
       "weight": 7,
       "category": "music",
       "mix": {
@@ -535,6 +538,7 @@
       },
       "related": [
         "RADWIMPS",
+        "ライブ",
         "東京大学"
       ],
       "evidence": [
@@ -543,58 +547,19 @@
     },
     {
       "label": "中南米旅行",
-      "summary": "メキシコやペルーを巡る旅行記を書いている。",
-      "weight": 6,
+      "summary": "メキシコやペルーを巡る旅行記を継続的に執筆している。",
+      "weight": 7,
       "category": "interest",
       "mix": {
         "research": 0,
-        "create": 2,
+        "create": 1,
         "play": 0,
         "explore": 3,
         "reflect": 2
       },
       "related": [
         "メキシコ",
-        "ペルー"
-      ],
-      "evidence": [
-        "note.com/chenchuchu"
-      ]
-    },
-    {
-      "label": "メキシコ",
-      "summary": "旅行記の舞台としてメキシコシティを訪れている。",
-      "weight": 5,
-      "category": "interest",
-      "mix": {
-        "research": 0,
-        "create": 1,
-        "play": 0,
-        "explore": 3,
-        "reflect": 1
-      },
-      "related": [
-        "中南米旅行",
-        "ペルー"
-      ],
-      "evidence": [
-        "note.com/chenchuchu"
-      ]
-    },
-    {
-      "label": "ペルー",
-      "summary": "マチュピチュやオリャンタイタンボに向かう旅の行程がある。",
-      "weight": 5,
-      "category": "interest",
-      "mix": {
-        "research": 0,
-        "create": 1,
-        "play": 0,
-        "explore": 3,
-        "reflect": 1
-      },
-      "related": [
-        "中南米旅行",
+        "ペルー",
         "マチュピチュ"
       ],
       "evidence": [
@@ -602,38 +567,41 @@
       ]
     },
     {
-      "label": "海外旅行への好奇心",
-      "summary": "小さな発見を楽しみ、想像を広げたいと書いている。",
+      "label": "小さな発見を楽しむ姿勢",
+      "summary": "海外旅行での些細な発見を楽しみ、疑問にして想像を広げたいと書いている。",
       "weight": 6,
       "category": "thought",
       "mix": {
         "research": 0,
         "create": 0,
         "play": 0,
-        "explore": 3,
+        "explore": 2,
         "reflect": 3
       },
       "related": [
-        "中南米旅行"
+        "海外旅行",
+        "note",
+        "観察"
       ],
       "evidence": [
         "note.com/chenchuchu"
       ]
     },
     {
-      "label": "小さな発見を大事にする考え",
-      "summary": "些細な発見を楽しみ、疑問に思い、想像力を膨らませたいと述べている。",
-      "weight": 6,
-      "category": "thought",
+      "label": "山岡家",
+      "summary": "中南米旅行の記憶の残滓として山岡家の味に触れている。",
+      "weight": 3,
+      "category": "interest",
       "mix": {
         "research": 0,
         "create": 0,
         "play": 0,
-        "explore": 1,
-        "reflect": 3
+        "explore": 0,
+        "reflect": 1
       },
       "related": [
-        "海外旅行への好奇心"
+        "note",
+        "旅行記"
       ],
       "evidence": [
         "note.com/chenchuchu"
