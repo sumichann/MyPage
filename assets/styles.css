@@ -624,9 +624,188 @@ a {
   border-top: 0;
 }
 
+/* Keep the portrait and its links visible while the home page scrolls. */
+.home-page {
+  --profile-width: clamp(12rem, 18vw, 16rem);
+  --profile-gap: clamp(1rem, 2.5vw, 2.5rem);
+  --toc-width: 11rem;
+  background: var(--paper);
+}
+
+.home-page main,
+.home-page .site-footer {
+  margin-left: calc(var(--profile-width) + var(--profile-gap));
+  margin-right: calc(var(--toc-width) + var(--profile-gap));
+}
+
+.profile-panel {
+  position: fixed;
+  z-index: 2;
+  top: clamp(6.5rem, 10vw, 9rem);
+  left: var(--profile-gap);
+  width: var(--profile-width);
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--paper);
+}
+
+.profile-panel .about-photo img {
+  max-height: calc(100svh - clamp(6.5rem, 10vw, 9rem) - 9rem);
+  border-radius: 0.25rem;
+  object-fit: contain;
+  object-position: top right;
+}
+
+.profile-panel .social-links {
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  width: 100%;
+  justify-self: stretch;
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.profile-panel .social-links a {
+  display: inline-flex;
+  flex: 1 1 0;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: 2.5rem;
+  border-radius: 0.35rem;
+}
+
+.profile-panel .social-icon {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+  object-fit: contain;
+}
+
+.profile-panel a[aria-label="note"] .social-icon {
+  width: 2rem;
+  height: 2rem;
+}
+
+/* Account for the transparent clear space in the official YouTube file. */
+.profile-panel a[aria-label="YouTube"] .social-icon {
+  flex-shrink: 0;
+  width: auto;
+  height: 2.32rem;
+}
+
+.profile-panel .social-links a:hover {
+  background: rgb(23 34 26 / 6%);
+  color: var(--ink);
+}
+
+.profile-panel .social-links a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.page-toc {
+  position: fixed;
+  z-index: 2;
+  top: clamp(6.5rem, 10vw, 9rem);
+  right: var(--profile-gap);
+  display: grid;
+  gap: 0.25rem;
+  width: var(--toc-width);
+  padding-left: 1rem;
+  border-left: 1px solid var(--line);
+}
+
+.toc-label {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.page-toc a {
+  padding-block: 0.5rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.page-toc a:hover,
+.page-toc a:focus-visible {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.home-page main > section {
+  padding-inline: clamp(1.5rem, 3vw, 3rem);
+  scroll-margin-top: 5rem;
+}
+
+.home-page .section-concept-stack {
+  inset-inline: clamp(1.5rem, 3vw, 3rem);
+}
+
+@media (min-width: 44.01rem) and (max-width: 64rem) {
+  .home-page main,
+  .home-page .site-footer {
+    margin-right: 0;
+  }
+
+  .page-toc {
+    position: static;
+    width: auto;
+    margin: 6.5rem 1.5rem 0 calc(var(--profile-width) + var(--profile-gap) + 1.5rem);
+  }
+
+  .home-page .about-section {
+    padding-top: 3rem;
+  }
+
+  .home-page .history-groups,
+  .home-page .likes-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.home-page .site-footer {
+  grid-template-columns: 1fr;
+}
+
+.home-page .category-legend {
+  justify-content: flex-start;
+}
+
+.profile-panel .category-legend {
+  display: flex;
+  gap: 0.6rem 0.8rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.profile-panel {
+  max-height: calc(100svh - clamp(6.5rem, 10vw, 9rem) - 1rem);
+  overflow-y: auto;
+}
+
+.profile-panel .about-photo img {
+  max-height: calc(100svh - clamp(6.5rem, 10vw, 9rem) - 20rem);
+}
+
 .about-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(14rem, 24rem);
+  grid-template-columns: minmax(0, 1fr);
   gap: clamp(2.5rem, 7vw, 7rem);
   align-items: start;
 }
@@ -993,6 +1172,55 @@ noscript {
 }
 
 @media (max-width: 44rem) {
+  .home-page main {
+    margin-top: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .home-page .site-footer {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .page-toc {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: auto;
+    margin: 22rem 1.5rem 2rem;
+  }
+
+  .home-page main > section {
+    scroll-margin-top: 22rem;
+  }
+
+  .profile-panel {
+    top: 3.75rem;
+    right: 1rem;
+    left: 1rem;
+    width: auto;
+    padding: 0.5rem 1rem 0.75rem;
+    background: var(--paper);
+    max-height: calc(100svh - 4.75rem);
+  }
+
+  .profile-panel .about-photo {
+    width: 4.5rem;
+    margin-inline: auto;
+  }
+
+  .profile-panel .about-photo img {
+    max-height: 6rem;
+  }
+
+  .profile-panel .social-links {
+    gap: 0.5rem 1rem;
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    letter-spacing: normal;
+  }
+
   .site-note {
     display: none;
   }
@@ -1098,7 +1326,7 @@ noscript {
   }
 
   .home-page .about-section {
-    padding-top: 6.5rem;
+    padding-top: 2rem;
   }
 
   .about-layout {

@@ -20,8 +20,53 @@
       </div>
     </header>
 
+    <aside class="profile-panel" aria-label="プロフィールと外部リンク">
+      <figure class="about-photo">
+        <img
+          src="assets/photo/my_photo.jpg"
+          alt="Sumiaki Kusahata standing in front of a waterfall"
+          width="1108"
+          height="1477"
+        >
+      </figure>
+      <nav class="social-links" aria-label="外部リンク">
+        <a href="https://www.linkedin.com/in/sumiaki-kusahata-b43729381" rel="me" aria-label="LinkedIn" title="LinkedIn">
+          <img class="social-icon" src="assets/icons/linkedin.png" width="24" height="24" alt="">
+        </a>
+        <a href="https://note.com/chenchuchu" rel="me" aria-label="note" title="note">
+          <img class="social-icon" src="assets/icons/note.svg" width="24" height="24" alt="">
+        </a>
+        <a href="https://www.youtube.com/@sumihosdrums" rel="me" aria-label="YouTube" title="YouTube">
+          <img class="social-icon" src="assets/icons/youtube.png" width="24" height="24" alt="">
+        </a>
+        <a href="https://github.com/sumichann" rel="me" aria-label="GitHub" title="GitHub">
+          <img class="social-icon" src="assets/icons/github.svg" width="24" height="24" alt="">
+        </a>
+      </nav>
+      <ul class="category-legend" aria-label="色とジャンルの対応">
+        <li class="legend-item" data-category="identity">identity</li>
+        <li class="legend-item" data-category="background">background</li>
+        <li class="legend-item" data-category="interest">interest</li>
+        <li class="legend-item" data-category="project">project</li>
+        <li class="legend-item" data-category="research">research</li>
+        <li class="legend-item" data-category="tech-skill">tech skill</li>
+        <li class="legend-item" data-category="tool">tool</li>
+        <li class="legend-item" data-category="music">music</li>
+        <li class="legend-item" data-category="books">books</li>
+        <li class="legend-item" data-category="thought">thought</li>
+      </ul>
+    </aside>
+
+    <nav class="page-toc" aria-label="目次">
+      <p class="toc-label">Contents</p>
+      <a href="#about">About</a>
+      <a href="#history">Education &amp; Experience</a>
+      <a href="#features">Research &amp; Features</a>
+      <a href="#likes">What I Like</a>
+    </nav>
+
     <main>
-      <section class="about-section" aria-labelledby="about-title">
+      <section id="about" class="about-section" aria-labelledby="about-title">
         <div class="section-concept-stack" aria-hidden="true">
           <!-- concept wordの置き場所 -->
           <div class="section-concept-words" data-concept-categories="identity"></div>
@@ -46,19 +91,10 @@
               </p>
             </div>
           </div>
-
-          <figure class="about-photo">
-            <img
-              src="assets/photo/my_photo.jpg"
-              alt="Sumiaki Kusahata standing in front of a waterfall"
-              width="1108"
-              height="1477"
-            >
-          </figure>
         </div>
       </section>
 
-      <section class="history-section" aria-labelledby="history-title">
+      <section id="history" class="history-section" aria-labelledby="history-title">
         <div class="section-concept-stack" aria-hidden="true">
           <div class="section-concept-words" data-concept-categories="background"></div>
         </div>
@@ -102,7 +138,7 @@
         </div>
       </section>
 
-      <section class="features-section" aria-labelledby="features-title">
+      <section id="features" class="features-section" aria-labelledby="features-title">
         <div class="section-concept-stack" aria-hidden="true">
           <div class="section-concept-words" data-concept-categories="research project"></div>
         </div>
@@ -175,7 +211,7 @@
         </ol>
       </section>
 
-      <section class="likes-section" aria-labelledby="likes-title">
+      <section id="likes" class="likes-section" aria-labelledby="likes-title">
         <div class="section-concept-stack" aria-hidden="true">
           <div class="section-concept-words" data-concept-categories="music books interest"></div>
         </div>
@@ -221,24 +257,6 @@
         <p>© 2026 <span class="copyright-name">Sumiaki Kusahata</span></p>
         <p id="concept-count"><a href="concepts.html">AI-generated concept map</a></p>
       </div>
-      <ul class="category-legend" aria-label="色とジャンルの対応">
-        <li class="legend-item" data-category="identity">identity</li>
-        <li class="legend-item" data-category="background">background</li>
-        <li class="legend-item" data-category="interest">interest</li>
-        <li class="legend-item" data-category="project">project</li>
-        <li class="legend-item" data-category="research">research</li>
-        <li class="legend-item" data-category="tech-skill">tech skill</li>
-        <li class="legend-item" data-category="tool">tool</li>
-        <li class="legend-item" data-category="music">music</li>
-        <li class="legend-item" data-category="books">books</li>
-        <li class="legend-item" data-category="thought">thought</li>
-      </ul>
-      <nav class="social-links" aria-label="外部リンク">
-        <a href="https://www.linkedin.com/in/sumiaki-kusahata-b43729381" rel="me">LinkedIn ↗</a>
-        <a href="https://note.com/chenchuchu" rel="me">note ↗</a>
-        <a href="https://www.youtube.com/@sumihosdrums" rel="me">YouTube ↗</a>
-        <a href="https://github.com/sumichann" rel="me">GitHub ↗</a>
-      </nav>
     </footer>
 
     <noscript>このページの表示にはJavaScriptが必要です。</noscript>

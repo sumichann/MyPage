@@ -1,0 +1,37 @@
+{
+  "retrievedOn": "2026-12-04",
+  "assets": [
+    {
+      "service": "linkedin",
+      "file": "linkedin.png",
+      "archiveMember": "in-logo/InBug-Black.png",
+      "sha256": "b80ab65537aad1b5013da98fe82d1c36c1bb4ca896fe7829a880cc5f307693ca",
+      "guidelines": "https://brand.linkedin.com/in-logo",
+      "downloadUrl": "https://content.linkedin.com/content/dam/me/business/en-us/amp/xbu/linkedin-revised-brand-guidelines/logos/in-logo.zip"
+    },
+    {
+      "service": "note",
+      "file": "note.svg",
+      "archiveMember": "note Visual Identity/main/icon.svg",
+      "sha256": "06310ab97e70be8b822261f3bc1aaff30a30c7185c93e9a55b19a948460b51e6",
+      "guidelines": "https://www.help-note.com/hc/ja/articles/360000235582",
+      "downloadUrl": "https://www.help-note.com/hc/ja/article_attachments/17204878543513"
+    },
+    {
+      "service": "github",
+      "file": "github.svg",
+      "archiveMember": "GitHub Logos/SVG/GitHub_Invertocat_Black.svg",
+      "sha256": "693d7abe6f899646cc2e96856723b45e95f71885a54910b2749f6decdf7e1ee1",
+      "guidelines": "https://brand.github.com/foundations/logo",
+      "downloadUrl": "https://brand.github.com/GitHub_Logos.zip"
+    },
+    {
+      "service": "youtube",
+      "file": "youtube.png",
+      "archiveMember": "YouTube_Icon/Digital/02 Almost Black/yt_icon_almostblack_digital.png",
+      "sha256": "b3d0f71c6d094af85651f918e69a66210dbcee23e5382511935b5ab9ca47b266",
+      "guidelines": "https://brand.youtube/youtube-icon/",
+      "downloadUrl": "https://www.gstatic.com/marketing-cms/78/29/3e68a1414bb28d0b7e47b44c3c91/youtube-icon.zip"
+    }
+  ]
+}
