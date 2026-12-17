@@ -769,7 +769,6 @@ a {
     padding-top: 3rem;
   }
 
-  .home-page .history-groups,
   .home-page .likes-list {
     grid-template-columns: 1fr;
   }
@@ -982,9 +981,7 @@ a {
   border: 0;
 }
 
-.section-label,
-.history-group h3,
-.history-date {
+.section-label {
   color: var(--muted);
   font-size: 0.65rem;
   letter-spacing: 0.12em;
@@ -1018,22 +1015,33 @@ a {
 
 .history-groups {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(2.5rem, 6vw, 6rem);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 2rem clamp(2rem, 4vw, 4rem);
   margin-top: clamp(2.5rem, 5vw, 4rem);
 }
 
 .history-group h3 {
-  margin: 0 0 1rem;
-  font-weight: 600;
+  margin: 0;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid currentColor;
+  font-size: 1.25rem;
+  letter-spacing: -0.025em;
 }
 
 .history-list {
-  display: grid;
-  gap: 1.8rem;
   margin: 0;
   padding: 0;
   list-style: none;
+  color: #414d44;
+  line-height: 1.45;
+}
+
+.history-list li {
+  padding: 1.25rem 0;
+}
+
+.history-list li + li {
+  border-top: 1px solid var(--line);
 }
 
 .history-list p {
@@ -1041,21 +1049,17 @@ a {
 }
 
 .history-date {
-  margin-bottom: 0.45rem !important;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
 }
 
-.history-role {
-  font-size: clamp(1rem, 1.5vw, 1.4rem);
+.history-list .history-primary {
+  margin: 0.4rem 0 0.2rem;
+  color: var(--ink);
+  font-size: clamp(1.125rem, 1.5vw, 1.4rem);
   font-weight: 600;
-  line-height: 1.05;
-  letter-spacing: -0.04em;
-}
-
-.history-place,
-.history-lab {
-  margin-top: 0.25rem !important;
-  color: var(--muted);
-  font-size: clamp(0.8rem, 1vw, 1rem);
+  line-height: 1.25;
+  letter-spacing: -0.025em;
 }
 
 .feature-list {
@@ -1344,10 +1348,6 @@ noscript {
 
   .section-concept-words {
     gap: 0.18rem 0.45rem;
-  }
-
-  .history-groups {
-    grid-template-columns: 1fr;
   }
 
   .likes-list {
