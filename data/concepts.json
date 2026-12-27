@@ -1,79 +1,80 @@
 {
-  "generatedAt": "2026-12-13T13:32:07.953111Z",
+  "generatedAt": "2026-12-27T05:52:37.813859Z",
   "model": "gpt-5.4-mini",
   "concepts": [
     {
-      "label": "草将 澄秋",
-      "summary": "東京大学の研究者・発信者としての本人名。",
+      "label": "Sumiaki Kusahata",
+      "summary": "東京大学の大学院生・研究者として、研究と制作の両方に関わる人物。",
       "weight": 10,
       "category": "identity",
       "mix": {
-        "research": 0,
-        "create": 0,
+        "research": 2,
+        "create": 2,
         "play": 0,
         "explore": 0,
-        "reflect": 0
+        "reflect": 1
       },
       "related": [
         "東京大学",
         "関野研究室",
-        "value exchange engineering"
+        "川原研究室",
+        "メルカリR4D"
       ],
       "evidence": [
         "github.com/sumichann",
+        "https://www.t.u-tokyo.ac.jp/en/press/pr2025-09-12-001",
+        "https://www.riise.u-tokyo.ac.jp/en/research_programs/vxe/members",
+        "https://www.bee.t.u-tokyo.ac.jp/member_e2024.html"
+      ]
+    },
+    {
+      "label": "東京大学",
+      "summary": "研究・所属・授業の文脈でたびたび現れる、学業と研究の基盤。",
+      "weight": 8,
+      "category": "background",
+      "mix": {
+        "research": 2,
+        "create": 1,
+        "play": 0,
+        "explore": 0,
+        "reflect": 1
+      },
+      "related": [
+        "関野研究室",
+        "川原研究室",
+        "価値交換工学"
+      ],
+      "evidence": [
+        "https://www.t.u-tokyo.ac.jp/en/press/pr2025-09-12-001",
         "https://www.bee.t.u-tokyo.ac.jp/member_e2024.html",
         "https://www.riise.u-tokyo.ac.jp/en/research_programs/vxe/members"
       ]
     },
     {
-      "label": "東京大学 工学系の研究環境",
-      "summary": "東京大学の工学系で研究・教育・共同研究に関わっている。",
-      "weight": 8,
-      "category": "background",
-      "mix": {
-        "research": 3,
-        "create": 2,
-        "play": 0,
-        "explore": 0,
-        "reflect": 1
-      },
-      "related": [
-        "関野研究室",
-        "価値交換工学",
-        "RIISE"
-      ],
-      "evidence": [
-        "https://www.bee.t.u-tokyo.ac.jp/member_e2024.html",
-        "https://www.riise.u-tokyo.ac.jp/en/research_programs/vxe/members",
-        "https://www.t.u-tokyo.ac.jp/en/press/pr2025-09-12-001"
-      ]
-    },
-    {
       "label": "関野研究室",
-      "summary": "東京大学・関野研究室に所属し、修士研究の文脈が見える。",
-      "weight": 8,
+      "summary": "東京大学の関野研究室に所属し、研究活動を行っている。",
+      "weight": 7,
       "category": "background",
       "mix": {
         "research": 3,
-        "create": 2,
+        "create": 1,
         "play": 0,
         "explore": 0,
         "reflect": 1
       },
       "related": [
-        "東京大学",
-        "MRI",
-        "脳磁図"
+        "脳磁図",
+        "B1マッピング",
+        "MRI"
       ],
       "evidence": [
         "https://www.bee.t.u-tokyo.ac.jp/member_e2024.html",
-        "https://archive.ismrm.org/2025/1112.html",
         "https://researchmap.jp/motofumi-fushimi"
       ]
     },
     {
       "label": "価値交換工学",
-      "summary": "人や社会との「交流」を重視する共同研究領域に関わっている。",
+      "summary": "メルカリR4Dと連携する価値交換工学の研究に関わっている。",
       "weight": 7,
       "category": "background",
       "mix": {
@@ -81,50 +82,27 @@
         "create": 2,
         "play": 0,
         "explore": 0,
-        "reflect": 3
+        "reflect": 2
       },
       "related": [
         "メルカリR4D",
         "循環型経済",
-        "コミュニケーション"
+        "衣類の環境負荷"
       ],
       "evidence": [
         "https://www.riise.u-tokyo.ac.jp/en/research_programs/vxe/members",
-        "https://www.riise.u-tokyo.ac.jp/news/vxe",
-        "note.com/chenchuchu"
+        "https://www.r4d.mercari.com/en/news/250922_vxe_lcm2025_media/",
+        "https://www.riise.u-tokyo.ac.jp/news/vxe"
       ]
     },
     {
-      "label": "メルカリ R4D との共同研究",
-      "summary": "メルカリR4Dと大学の共同研究に参加している。",
-      "weight": 7,
-      "category": "background",
-      "mix": {
-        "research": 3,
-        "create": 2,
-        "play": 0,
-        "explore": 0,
-        "reflect": 1
-      },
-      "related": [
-        "古着の環境負荷",
-        "LCA",
-        "AI"
-      ],
-      "evidence": [
-        "https://r4d.mercari.com/en/news/250922_vxe_lcm2025_media/",
-        "https://www.r4d.mercari.com/en/publications/",
-        "https://www.t.u-tokyo.ac.jp/en/press/pr2025-09-12-001"
-      ]
-    },
-    {
-      "label": "古着一着ごとの環境負荷推定",
-      "summary": "フリマアプリの古着について、画像と言語を使って環境負荷を推定する研究。",
-      "weight": 10,
+      "label": "衣類の環境負荷の可視化",
+      "summary": "古着一着ごとの温室効果ガス排出量をAIで見える化する研究に関わっている。",
+      "weight": 9,
       "category": "research",
       "mix": {
         "research": 3,
-        "create": 3,
+        "create": 2,
         "play": 0,
         "explore": 0,
         "reflect": 1
@@ -136,14 +114,15 @@
       ],
       "evidence": [
         "https://www.t.u-tokyo.ac.jp/en/press/pr2025-09-12-001",
-        "https://r4d.mercari.com/en/news/250922_vxe_lcm2025_media/",
-        "https://www.r4d.mercari.com/en/publications/"
+        "https://www.r4d.mercari.com/en/news/250922_vxe_lcm2025_media/",
+        "https://www.r4d.mercari.com/en/publications/",
+        "https://www.riise.u-tokyo.ac.jp/news/vxe"
       ]
     },
     {
-      "label": "ライフサイクルアセスメント（LCA）",
-      "summary": "製品のライフサイクル全体の環境影響評価に取り組んでいる。",
-      "weight": 9,
+      "label": "LCA",
+      "summary": "衣類や中古品の環境影響を評価するライフサイクルアセスメントに取り組んでいる。",
+      "weight": 8,
       "category": "research",
       "mix": {
         "research": 3,
@@ -153,40 +132,18 @@
         "reflect": 1
       },
       "related": [
-        "古着",
-        "環境影響",
-        "Scope 3"
+        "衣類の環境負荷の可視化",
+        "循環型経済"
       ],
       "evidence": [
         "https://www.t.u-tokyo.ac.jp/en/press/pr2025-09-12-001",
-        "https://r4d.mercari.com/en/news/250922_vxe_lcm2025_media/"
+        "https://www.r4d.mercari.com/en/news/250922_vxe_lcm2025_media/"
       ]
     },
     {
-      "label": "Vision-Language Model と GPT-4o",
-      "summary": "画像と文章をまたいで情報抽出するAIを研究で利用している。",
-      "weight": 8,
-      "category": "tool",
-      "mix": {
-        "research": 3,
-        "create": 2,
-        "play": 0,
-        "explore": 0,
-        "reflect": 0
-      },
-      "related": [
-        "古着の環境負荷推定",
-        "画像解析",
-        "文章抽出"
-      ],
-      "evidence": [
-        "https://www.t.u-tokyo.ac.jp/en/press/pr2025-09-12-001"
-      ]
-    },
-    {
-      "label": "MNE-Python",
-      "summary": "神経生理データ解析のオープンソースPythonパッケージへの貢献がある。",
-      "weight": 7,
+      "label": "GPT-4o",
+      "summary": "フリマアプリの画像や説明文から衣類情報を抽出するために用いた。",
+      "weight": 6,
       "category": "tool",
       "mix": {
         "research": 2,
@@ -196,49 +153,66 @@
         "reflect": 0
       },
       "related": [
-        "Python",
-        "MEG",
-        "EEG"
+        "衣類の環境負荷の可視化",
+        "vision-language model"
       ],
       "evidence": [
-        "https://researchmap.jp/motofumi-fushimi"
+        "https://www.t.u-tokyo.ac.jp/en/press/pr2025-09-12-001"
       ]
     },
     {
-      "label": "Python",
-      "summary": "GitHub上の複数リポジトリで使っている主要言語。",
+      "label": "GitHub Pagesの個人サイト",
+      "summary": "Pythonで実装した個人ウェブサイトをGitHub Pagesで公開している。",
       "weight": 6,
-      "category": "tool",
+      "category": "project",
       "mix": {
-        "research": 1,
-        "create": 2,
+        "research": 0,
+        "create": 3,
         "play": 0,
         "explore": 0,
-        "reflect": 0
+        "reflect": 1
       },
       "related": [
-        "MyPage",
-        "annotation-app",
-        "riise_webapp_checking"
+        "Python",
+        "MyPage"
       ],
       "evidence": [
         "github.com/sumichann"
       ]
     },
     {
-      "label": "Jupyter Notebook",
-      "summary": "修士実験コードをNotebookで扱っている。",
-      "weight": 6,
-      "category": "tool",
+      "label": "annotation-app",
+      "summary": "個人のGitHubリポジトリとして公開されたアノテーション用アプリ。",
+      "weight": 5,
+      "category": "project",
       "mix": {
-        "research": 3,
-        "create": 1,
+        "research": 2,
+        "create": 3,
         "play": 0,
         "explore": 0,
         "reflect": 0
       },
       "related": [
-        "master_experience"
+        "Python"
+      ],
+      "evidence": [
+        "github.com/sumichann"
+      ]
+    },
+    {
+      "label": "riise_webapp_checking",
+      "summary": "Webアプリの確認・検証に関わるPythonリポジトリ。",
+      "weight": 5,
+      "category": "project",
+      "mix": {
+        "research": 1,
+        "create": 3,
+        "play": 0,
+        "explore": 0,
+        "reflect": 0
+      },
+      "related": [
+        "Python"
       ],
       "evidence": [
         "github.com/sumichann"
@@ -246,7 +220,7 @@
     },
     {
       "label": "音声修士実験",
-      "summary": "GitHub上に音声の修士実験コードを公開している。",
+      "summary": "音声分野の修士実験コードを作成していた。",
       "weight": 7,
       "category": "research",
       "mix": {
@@ -257,60 +231,100 @@
         "reflect": 0
       },
       "related": [
-        "Jupyter Notebook",
-        "東京大学"
+        "Jupyter Notebook"
       ],
       "evidence": [
         "github.com/sumichann"
       ]
     },
     {
-      "label": "脳磁図（MEG）",
-      "summary": "脳磁図の計測・逆問題・磁気シールドに関わる研究歴がある。",
+      "label": "ドラム",
+      "summary": "中学から続け、今もバンド演奏で楽しんでいる楽器。",
       "weight": 9,
-      "category": "research",
+      "category": "music",
       "mix": {
-        "research": 3,
-        "create": 2,
-        "play": 0,
+        "research": 0,
+        "create": 1,
+        "play": 3,
         "explore": 0,
-        "reflect": 0
+        "reflect": 1
       },
       "related": [
-        "磁気シールド",
-        "多重極モデル",
-        "MRI"
+        "バンド演奏",
+        "YouTubeの演奏動画"
       ],
       "evidence": [
-        "https://researchmap.jp/motofumi-fushimi",
-        "https://archive.ismrm.org/2025/1112.html"
+        "note.com/chenchuchu",
+        "youtube.com/@sumihosdrums"
       ]
     },
     {
-      "label": "MRI と B1 マッピング",
-      "summary": "MRIを用いた電磁気特性画像化やB1マッピングに関わっている。",
-      "weight": 8,
-      "category": "research",
+      "label": "バンド演奏",
+      "summary": "観客との『交流』として捉え、ライブ演奏を楽しんでいる。",
+      "weight": 9,
+      "category": "music",
       "mix": {
-        "research": 3,
+        "research": 0,
         "create": 2,
-        "play": 0,
+        "play": 3,
         "explore": 0,
-        "reflect": 0
+        "reflect": 2
       },
       "related": [
-        "Bloch-Siegert shift",
-        "7T scanner"
+        "ドラム",
+        "ライブ",
+        "RADWIMPSコピー"
       ],
       "evidence": [
-        "https://researchmap.jp/motofumi-fushimi",
-        "https://archive.ismrm.org/2025/1112.html"
+        "note.com/chenchuchu",
+        "youtube.com/@sumihosdrums"
+      ]
+    },
+    {
+      "label": "RADWIMPSコピー",
+      "summary": "大学の五月祭や卒業ライブでRADWIMPSの曲を演奏している。",
+      "weight": 8,
+      "category": "music",
+      "mix": {
+        "research": 0,
+        "create": 2,
+        "play": 3,
+        "explore": 0,
+        "reflect": 1
+      },
+      "related": [
+        "五月祭",
+        "君と羊と青",
+        "ハイパーベンチレイション",
+        "トレモロ"
+      ],
+      "evidence": [
+        "youtube.com/@sumihosdrums"
+      ]
+    },
+    {
+      "label": "五月祭ステージ",
+      "summary": "東京大学五月祭のステージでバンド演奏を行った。",
+      "weight": 7,
+      "category": "music",
+      "mix": {
+        "research": 0,
+        "create": 1,
+        "play": 3,
+        "explore": 0,
+        "reflect": 1
+      },
+      "related": [
+        "RADWIMPSコピー"
+      ],
+      "evidence": [
+        "youtube.com/@sumihosdrums"
       ]
     },
     {
       "label": "中南米旅行",
-      "summary": "メキシコ、ペルーを含む旅行を長文で記録している。",
-      "weight": 7,
+      "summary": "メキシコやペルーを巡る旅行を、細かな発見を大事にしながら記録している。",
+      "weight": 8,
       "category": "interest",
       "mix": {
         "research": 0,
@@ -329,10 +343,10 @@
       ]
     },
     {
-      "label": "海外旅行の高揚感",
-      "summary": "旅先での小さな発見や想像を大事にしたいという感覚を語っている。",
+      "label": "マチュピチュ",
+      "summary": "中南米旅行の中で、畏敬の念を抱いた場所として言及している。",
       "weight": 6,
-      "category": "thought",
+      "category": "interest",
       "mix": {
         "research": 0,
         "create": 0,
@@ -341,224 +355,92 @@
         "reflect": 3
       },
       "related": [
-        "中南米旅行",
-        "発見",
-        "想像力"
+        "中南米旅行"
       ],
       "evidence": [
         "note.com/chenchuchu"
       ]
     },
     {
-      "label": "ドラム",
-      "summary": "中学から続け、今もバンド演奏を楽しんでいる。",
-      "weight": 9,
-      "category": "music",
-      "mix": {
-        "research": 0,
-        "create": 1,
-        "play": 3,
-        "explore": 0,
-        "reflect": 1
-      },
-      "related": [
-        "バンド演奏",
-        "ライブ",
-        "YouTube"
-      ],
-      "evidence": [
-        "note.com/chenchuchu",
-        "youtube.com/@sumihosdrums"
-      ]
-    },
-    {
-      "label": "バンド演奏",
-      "summary": "仲間とのライブやコピー演奏を継続している。",
-      "weight": 9,
-      "category": "music",
-      "mix": {
-        "research": 0,
-        "create": 1,
-        "play": 3,
-        "explore": 0,
-        "reflect": 1
-      },
-      "related": [
-        "ドラム",
-        "RADWIMPS",
-        "コピー演奏"
-      ],
-      "evidence": [
-        "note.com/chenchuchu",
-        "youtube.com/@sumihosdrums"
-      ]
-    },
-    {
-      "label": "ギター",
-      "summary": "近年ギターを始め、購入1年記念の演奏動画も投稿している。",
-      "weight": 8,
-      "category": "music",
-      "mix": {
-        "research": 0,
-        "create": 1,
-        "play": 3,
-        "explore": 0,
-        "reflect": 1
-      },
-      "related": [
-        "RADWIMPS",
-        "YouTube",
-        "五月祭"
-      ],
-      "evidence": [
-        "youtube.com/@sumihosdrums"
-      ]
-    },
-    {
-      "label": "RADWIMPS コピー",
-      "summary": "RADWIMPSの楽曲をコピーして五月祭やライブで演奏している。",
-      "weight": 9,
-      "category": "music",
-      "mix": {
-        "research": 0,
-        "create": 1,
-        "play": 3,
-        "explore": 0,
-        "reflect": 1
-      },
-      "related": [
-        "五月祭",
-        "ハイパーベンチレイション",
-        "君と羊と青"
-      ],
-      "evidence": [
-        "youtube.com/@sumihosdrums"
-      ]
-    },
-    {
-      "label": "五月祭ステージ",
-      "summary": "東京大学五月祭のステージでバンド演奏を行っている。",
-      "weight": 8,
-      "category": "music",
-      "mix": {
-        "research": 0,
-        "create": 1,
-        "play": 3,
-        "explore": 1,
-        "reflect": 1
-      },
-      "related": [
-        "東京大学",
-        "RADWIMPS",
-        "ライブ"
-      ],
-      "evidence": [
-        "youtube.com/@sumihosdrums"
-      ]
-    },
-    {
-      "label": "サークルの卒業ライブ",
-      "summary": "サークルの卒業ライブで演奏した記録がある。",
-      "weight": 6,
-      "category": "music",
-      "mix": {
-        "research": 0,
-        "create": 1,
-        "play": 3,
-        "explore": 0,
-        "reflect": 1
-      },
-      "related": [
-        "RADWIMPS",
-        "ライブ",
-        "バンド"
-      ],
-      "evidence": [
-        "youtube.com/@sumihosdrums"
-      ]
-    },
-    {
-      "label": "YouTube 共同チャンネル",
-      "summary": "写真や演奏記録を放出する目的で共同チャンネルを運営している。",
-      "weight": 6,
-      "category": "project",
-      "mix": {
-        "research": 0,
-        "create": 2,
-        "play": 2,
-        "explore": 0,
-        "reflect": 1
-      },
-      "related": [
-        "sumiho's drums",
-        "ドラム",
-        "ギター"
-      ],
-      "evidence": [
-        "youtube.com/@sumihosdrums"
-      ]
-    },
-    {
-      "label": "「交流」という世界観",
-      "summary": "世界や他者と交換・応答を生むことを重視する考え方を述べている。",
+      "label": "交流",
+      "summary": "世界や他者と交換し合うことを重視し、研究や制作の動機としている。",
       "weight": 8,
       "category": "thought",
       "mix": {
         "research": 1,
         "create": 1,
         "play": 0,
-        "explore": 0,
+        "explore": 1,
         "reflect": 3
       },
       "related": [
-        "研究",
         "音楽",
-        "product"
+        "研究",
+        "プロダクト"
       ],
       "evidence": [
         "note.com/chenchuchu"
       ]
     },
     {
-      "label": "社会実装志向",
-      "summary": "研究やインターンを通じて社会に情報を提示し、反応を得たいと考えている。",
+      "label": "他者への情報提示",
+      "summary": "研究や制作を、Userや観客に何かを提示し反応を得る行為として捉えている。",
       "weight": 7,
       "category": "thought",
       "mix": {
         "research": 2,
-        "create": 1,
-        "play": 0,
-        "explore": 0,
-        "reflect": 3
-      },
-      "related": [
-        "価値交換工学",
-        "メルカリR4D",
-        "インターン"
-      ],
-      "evidence": [
-        "note.com/chenchuchu"
-      ]
-    },
-    {
-      "label": "プロダクト制作",
-      "summary": "エンジニアとして何かを作り、世界やクライアントとやり取りすることに意味を置いている。",
-      "weight": 7,
-      "category": "thought",
-      "mix": {
-        "research": 1,
-        "create": 3,
+        "create": 2,
         "play": 0,
         "explore": 0,
         "reflect": 2
       },
       "related": [
-        "インターン",
-        "研究",
-        "交流"
+        "社会実装",
+        "プロダクト",
+        "バンド演奏"
       ],
       "evidence": [
         "note.com/chenchuchu"
+      ]
+    },
+    {
+      "label": "Python",
+      "summary": "GitHub上の複数リポジトリで用いている主要な実装言語。",
+      "weight": 5,
+      "category": "tool",
+      "mix": {
+        "research": 1,
+        "create": 2,
+        "play": 0,
+        "explore": 0,
+        "reflect": 0
+      },
+      "related": [
+        "GitHub Pagesの個人サイト",
+        "annotation-app",
+        "riise_webapp_checking"
+      ],
+      "evidence": [
+        "github.com/sumichann"
+      ]
+    },
+    {
+      "label": "Jupyter Notebook",
+      "summary": "修士実験コードの記述に使っている。",
+      "weight": 4,
+      "category": "tool",
+      "mix": {
+        "research": 2,
+        "create": 1,
+        "play": 0,
+        "explore": 0,
+        "reflect": 0
+      },
+      "related": [
+        "音声修士実験"
+      ],
+      "evidence": [
+        "github.com/sumichann"
       ]
     }
   ]
